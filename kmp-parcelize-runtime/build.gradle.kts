@@ -44,12 +44,7 @@ kotlin {
   linuxX64()
   linuxArm64()
 
-  androidNativeArm32()
-  androidNativeArm64()
-  androidNativeX64()
-  androidNativeX86()
-
-  wasmWasi { nodejs() }
+  wasmWasi { wasmtime() }
 
   sourceSets {
     sourceSets {

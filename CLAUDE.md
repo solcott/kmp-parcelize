@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 KMP-Parcelize is a Gradle plugin + runtime library that enables Kotlin's official Parcelize plugin for Kotlin Multiplatform (KMP) projects. On Android, classes annotated with `@Parcelize` get full `Parcelable` serialization. On all other targets (JVM, JS, WASM, Native), the annotations and interface are no-ops/stubs.
 
 - Group: `io.github.solcott`
-- Version: `1.1.1-SNAPSHOT`
+- Version: `1.2.0-SNAPSHOT`
 - Kotlin: 2.5.0 / Java toolchain: 25 / Java compatibility: 17
 
 ## Build Commands
@@ -43,7 +43,7 @@ A KMP library with three source sets:
 
 ### `build-logic`
 Convention plugins consumed by this repo's own modules:
-- `kmp-targets.gradle.kts` — Configures all KMP targets (JVM, JS, WASM, iOS/macOS/Linux/Windows native, Android native)
+- `kmp-targets.gradle.kts` — Configures all KMP targets (JVM, JS, WASM, iOS/macOS/Linux/Windows native)
 - `kmp-android.gradle.kts` — Android SDK config (compileSdk 37.1, minSdk 26)
 - `kmp-jvm.gradle.kts` — JVM toolchain (Java 25)
 

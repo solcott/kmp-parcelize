@@ -8,6 +8,8 @@ Changed:
 
 Removed:
 - `watchosArm32` target. Kotlin 2.5.0 no longer supports compiling for it.
+- `androidNativeArm32`, `androidNativeArm64`, `androidNativeX64` and `androidNativeX86` targets,
+  which Kotlin 2.5.0 deprecates for removal.
 
 ## [1.1.0] - 2026-11-23
 [1.1.0]: https://github.com/solcott/kmp-parcelize/releases/tag/1.1.0

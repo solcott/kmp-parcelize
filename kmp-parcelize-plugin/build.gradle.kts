@@ -6,7 +6,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile
 plugins {
   `kotlin-dsl`
   id("java-gradle-plugin")
-  id("project-config")
+  alias(libs.plugins.ktfmt)
   alias(libs.plugins.publish)
   alias(libs.plugins.plugin.publish)
   alias(libs.plugins.gmazzo.buildconfig)
@@ -42,6 +42,11 @@ tasks.withType<JavaCompile>().configureEach {
   //  options.release.set(compatVersion.toInt())
   sourceCompatibility = compatVersion
   targetCompatibility = compatVersion
+}
+
+ktfmt {
+  googleStyle()
+  removeUnusedImports = true
 }
 
 buildConfig {
