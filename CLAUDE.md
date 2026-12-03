@@ -8,7 +8,7 @@ KMP-Parcelize is a Gradle plugin + runtime library that enables Kotlin's officia
 
 - Group: `io.github.solcott`
 - Version: `1.1.1-SNAPSHOT`
-- Kotlin: 2.3.20 / Java toolchain: 24 / Java compatibility: 17
+- Kotlin: 2.5.0 / Java toolchain: 25 / Java compatibility: 17
 
 ## Build Commands
 
@@ -44,8 +44,8 @@ A KMP library with three source sets:
 ### `build-logic`
 Convention plugins consumed by this repo's own modules:
 - `kmp-targets.gradle.kts` — Configures all KMP targets (JVM, JS, WASM, iOS/macOS/Linux/Windows native, Android native)
-- `kmp-android.gradle.kts` — Android SDK config (compileSdk 36, minSdk 26)
-- `kmp-jvm.gradle.kts` — JVM toolchain (Java 24)
+- `kmp-android.gradle.kts` — Android SDK config (compileSdk 37.1, minSdk 26)
+- `kmp-jvm.gradle.kts` — JVM toolchain (Java 25)
 
 ### `sample`
 Demonstrates usage: `sample/shared` is a KMP module applying the plugin, with `UserData.kt` showing `@Parcelize`-annotated data classes. `sample/androidApp` consumes the shared module.

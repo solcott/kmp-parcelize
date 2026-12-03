@@ -10,7 +10,9 @@ val libs: VersionCatalog = the<VersionCatalogsExtension>().named("libs")
 
 kotlin {
   android {
-    compileSdk = libs.findVersion("androidCompileSdk").get().requiredVersion.toInt()
+    compileSdk {
+      version = release(libs.findVersion("androidCompileSdk").get().requiredVersion.toInt()) { minorApiLevel = 1 }
+    }
     minSdk = libs.findVersion("androidMinSdk").get().requiredVersion.toInt()
     compilerOptions {
       jvmTarget = JvmTarget.fromTarget(libs.findVersion("jvm-compat").get().requiredVersion)

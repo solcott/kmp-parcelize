@@ -3,6 +3,12 @@
 ## [Unreleased]
 [Unreleased]: https://github.com/solcott/kmp-parcelize/compare/1.1.0...HEAD
 
+Changed:
+- Kotlin 2.5.0 and Compose Multiplatform 1.13.0.
+
+Removed:
+- `watchosArm32` target. Kotlin 2.5.0 no longer supports compiling for it.
+
 ## [1.1.0] - 2026-11-23
 [1.1.0]: https://github.com/solcott/kmp-parcelize/releases/tag/1.1.0
 

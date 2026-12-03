@@ -34,7 +34,6 @@ kotlin {
   // These targets are not supported by compose multiplatform so define here instead of
   // "kmp-targets"
 
-  watchosArm32()
   watchosArm64()
   watchosSimulatorArm64()
   watchosDeviceArm64()

@@ -10,7 +10,6 @@ plugins {
   alias(libs.plugins.kotlin.multiplatform) apply false
   alias(libs.plugins.kotlin.parcelize) apply false
   alias(libs.plugins.kotlin.compose) apply false
-  alias(libs.plugins.google.devtools.ksp) apply false
   alias(libs.plugins.sort.dependencies)
   alias(libs.plugins.publish) apply false
   // Applies and configures ktfmt for every project; see build-logic/.../project-config.gradle.kts

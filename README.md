@@ -205,7 +205,7 @@ You will also need to apply `org.jetbrains.kotlin.plugin.parcelize` and configur
 | JVM | `jvm` |
 | JS | `js(IR)` — browser, Node.js |
 | Wasm | `wasmJs` — browser, Node.js |
-| Apple | `iosArm64`, `iosSimulatorArm64`, `macosArm64`, `watchosArm32`, `watchosArm64`, `watchosSimulatorArm64`, `watchosDeviceArm64`, `tvosArm64`, `tvosSimulatorArm64` |
+| Apple | `iosArm64`, `iosSimulatorArm64`, `macosArm64`, `watchosArm64`, `watchosSimulatorArm64`, `watchosDeviceArm64`, `tvosArm64`, `tvosSimulatorArm64` |
 | Linux | `linuxX64`, `linuxArm64` |
 | Windows | `mingwX64` |
 | Android Native | `androidNativeArm32`, `androidNativeArm64`, `androidNativeX64`, `androidNativeX86` |
