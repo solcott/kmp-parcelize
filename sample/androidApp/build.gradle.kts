@@ -21,7 +21,9 @@ android {
     sourceCompatibility = javaCompatVersion
   }
   namespace = "io.github.solcott.kmp.parcelize.sample.android"
-  compileSdk = libs.versions.androidCompileSdk.get().toInt()
+  compileSdk {
+    version = release(libs.versions.androidCompileSdk.get().toInt()) { minorApiLevel = 1 }
+  }
 
   defaultConfig {
     applicationId = "io.github.solcott.kmp.parcelize.sample"

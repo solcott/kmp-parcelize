@@ -10,7 +10,6 @@ plugins {
   alias(libs.plugins.kotlin.multiplatform) apply false
   alias(libs.plugins.kotlin.parcelize) apply false
   alias(libs.plugins.kotlin.compose) apply false
-  alias(libs.plugins.google.devtools.ksp) apply false
   alias(libs.plugins.sort.dependencies)
   alias(libs.plugins.publish) apply false
   // Applies and configures ktfmt for every project; see build-logic/.../project-config.gradle.kts
@@ -21,7 +20,7 @@ plugins {
 // on macOS, but Linux CI rewrites the lock to drop it. Report the mismatch as a warning instead
 // of failing the build so the lock stays portable across macOS dev machines and Linux CI.
 plugins.withType<YarnPlugin> {
-  with(the<YarnRootExtension>()) { yarnLockMismatchReport = YarnLockMismatchReport.WARNING }
+  with(the<YarnRootExtension>()) { yarnLockMismatchReportProperty = YarnLockMismatchReport.WARNING }
 }
 
 tasks.named<UpdateDaemonJvm>("updateDaemonJvm") {

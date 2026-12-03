@@ -3,7 +3,9 @@ pluginManagement {
   repositories { gradlePluginPortal() }
 
   includeBuild("../build-settings-logic")
-  includeBuild("../build-logic")
+  // build-logic is deliberately not included: its plugins put the Kotlin Gradle Plugin on this
+  // build's classpath, and `kotlin-dsl` would then compile with that Kotlin version instead of
+  // Gradle's embedded one.
 }
 
 plugins { id("kmpparcelizesettings") }

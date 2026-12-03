@@ -11,7 +11,7 @@ Use `@Parcelize` and `Parcelable` in Kotlin Multiplatform **common code**. On An
 
 - **Single annotation in common code** — use `@Parcelize` and `Parcelable` from `commonMain` without any platform-specific wiring.
 - **Zero boilerplate** — the Gradle plugin automatically applies `kotlin-parcelize`, adds the runtime dependency, and configures the compiler.
-- **Full target support** — Android, JVM, JS, Wasm, iOS, macOS, watchOS, tvOS, Linux, Windows, and Android Native.
+- **Full target support** — Android, JVM, JS, Wasm, iOS, macOS, watchOS, tvOS, Linux, and Windows.
 
 ## Getting Started
 
@@ -99,7 +99,7 @@ The common `Parcel` exposes a subset of `android.os.Parcel`: `readString`/`write
 
 ## Snapshots
 
-Snapshot builds of the next version are published from `main` to the [Maven Central snapshots repository](https://central.sonatype.com/repository/maven-snapshots/). The current snapshot version is `1.1.1-SNAPSHOT`.
+Snapshot builds of the next version are published from `main` to the [Maven Central snapshots repository](https://central.sonatype.com/repository/maven-snapshots/). The current snapshot version is `1.2.0-SNAPSHOT`.
 
 Add the snapshots repository in your `settings.gradle.kts` — under `pluginManagement` for the Gradle plugin, and under `dependencyResolutionManagement` for the runtime library:
 
@@ -137,7 +137,7 @@ Then use the snapshot version:
 ```kotlin
 // build.gradle.kts
 plugins {
-    id("io.github.solcott.kmp.parcelize") version "1.1.1-SNAPSHOT"
+    id("io.github.solcott.kmp.parcelize") version "1.2.0-SNAPSHOT"
 }
 ```
 
@@ -204,11 +204,10 @@ You will also need to apply `org.jetbrains.kotlin.plugin.parcelize` and configur
 | Android | via `com.android.kotlin.multiplatform.library` or `com.android.library` |
 | JVM | `jvm` |
 | JS | `js(IR)` — browser, Node.js |
-| Wasm | `wasmJs` — browser, Node.js |
-| Apple | `iosArm64`, `iosSimulatorArm64`, `macosArm64`, `watchosArm32`, `watchosArm64`, `watchosSimulatorArm64`, `watchosDeviceArm64`, `tvosArm64`, `tvosSimulatorArm64` |
+| Wasm | `wasmJs` — browser, Node.js; `wasmWasi` — wasmtime |
+| Apple | `iosArm64`, `iosSimulatorArm64`, `macosArm64`, `watchosArm64`, `watchosSimulatorArm64`, `watchosDeviceArm64`, `tvosArm64`, `tvosSimulatorArm64` |
 | Linux | `linuxX64`, `linuxArm64` |
 | Windows | `mingwX64` |
-| Android Native | `androidNativeArm32`, `androidNativeArm64`, `androidNativeX64`, `androidNativeX86` |
 
 ## Sample
 
